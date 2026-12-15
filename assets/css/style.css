@@ -1003,6 +1003,12 @@ code {
   margin: 0 0 0.75rem;
 }
 
+/* Faculty qualification */
+.qualification {
+    font-size: 16px !important;
+    font-weight: normal;
+}
+
 .week-chapter__objective {
   margin: 0;
   font-size: 0.95rem;
