@@ -25,6 +25,14 @@ The project is also documented in a PowerPoint presentation covering the project
 
 **Format:** PowerPoint (.pptx)
 
+## Project Report
+
+The complete CSP program book is available as a PDF document. It contains the project's academic documentation and supporting material.
+
+**[View or download the CSP project report (PDF)](./CSP_Water_Facilities_And_Drinking_Water_Availability_file.pdf)**
+
+**Format:** PDF
+
 ## Website Features
 
 - **Project Overview:** Introduction, objectives, study area and field methodology.
@@ -101,6 +109,7 @@ CSP-Water-Facilities/
 ├── README.md
 ├── index.html
 ├── CSP_Water_Facilities_And_Drinking_Water_Avaliability_PPT.pptx
+├── CSP_Water_Facilities_And_Drinking_Water_Availability_file.pdf
 │
 └── assets/
     ├── css/
