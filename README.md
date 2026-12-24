@@ -17,6 +17,14 @@ Through field observations, community interactions and photographic documentatio
 
 The accompanying website presents the project findings through an interactive, documentary-style digital experience.
 
+## Project Presentation
+
+The project is also documented in a PowerPoint presentation covering the project overview, objectives, eight-week fieldwork journey, observations, water facilities, website development, findings and conclusion.
+
+**[View or download the final CSP presentation](./CSP_Water_Facilities_And_Drinking_Water_Avaliability_PPT.pptx)**
+
+**Format:** PowerPoint (.pptx)
+
 ## Website Features
 
 - **Project Overview:** Introduction, objectives, study area and field methodology.
@@ -92,6 +100,7 @@ CSP-Water-Facilities/
 ├── .nojekyll
 ├── README.md
 ├── index.html
+├── CSP_Water_Facilities_And_Drinking_Water_Avaliability_PPT.pptx
 │
 └── assets/
     ├── css/
@@ -133,16 +142,13 @@ An HTTP server is recommended instead of opening `index.html` directly through `
 
 ## Deployment — GitHub Pages
 
-This website is designed for deployment using GitHub Pages.
+This repository can be published using GitHub Pages.
 
-1. Create a public GitHub repository.
-2. Upload the website files and folders to the repository root.
-3. Open **Settings → Pages**.
-4. Select **Deploy from a branch**.
-5. Choose the `main` branch and `/ (root)` folder.
-6. Save the publishing configuration.
-
-GitHub Pages will publish the static website.
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Choose the `main` branch and `/ (root)` folder.
+4. Click **Save**.
+5. After the deployment completes, use the GitHub Pages URL shown in the Pages settings to access the website.
 
 ## Project Credits
 
@@ -160,14 +166,9 @@ We also acknowledge OpenStreetMap contributors for providing the geographical ma
 
 ---
 
-*An academic Community Service Project documenting local water facilities through fieldwork, photographs and an interactive digital presentation.*
-
-
-
-
-
+*An academic Community Service Project documenting local water facilities through fieldwork, photographs, an interactive website and a project presentation.*
 
 ## Author
 
-Fameed Shaik
+Fameed Shaik  
 (24JNA31032)
